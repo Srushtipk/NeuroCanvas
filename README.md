@@ -107,12 +107,11 @@ Add API Keys: Before running, add your GEMINI_API_KEY and other required keys to
 View the Live App: Once running, a webview panel will open inside Replit showing your live application. You can also open it in a new browser tab.
 
 🤝 Meet the Team
+Srushti P K
 
 Srushti Ravindra
 
 Smruthi Ravindra
-
-Srushti P K
 
 Syeda Fathima
 
