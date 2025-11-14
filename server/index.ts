@@ -6,7 +6,7 @@ import { setupAuth } from "./auth";
 const app = express();
 
 // Setup authentication before other middleware
-setupAuth(app);
+//setupAuth(app);
 
 declare module 'http' {
   interface IncomingMessage {
